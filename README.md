@@ -1,4 +1,4 @@
-# Ritvik Kasireddy — Personal Portfolio
+# Ritvik Kasireddy | Personal Portfolio
 
 A responsive, accessible, one-page portfolio implemented in plain HTML, CSS, and JavaScript from the approved Figma design.
 
